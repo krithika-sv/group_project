@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luminar Events</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Icons from font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+</head>
+
+<body class="text-center">
+    <header>
+
+        <nav class="flex justify-between items-center py-3 px-6 relative">
+
+            <!-- Logo -->
+            <img width="180px" src="./media/logo.png" alt="logo">
+
+            <!-- Hidden Checkbox -->
+            <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+            <!-- Hamburger Icon -->
+            <label for="menu-toggle" class="lg:hidden text-3xl cursor-pointer">
+                <span class="peer-checked:hidden">☰</span>
+                <span class="hidden peer-checked:inline">✖</span>
+            </label>
+
+            <!-- Menu -->
+            <ul class="hidden peer-checked:flex flex-col absolute top-26 left-0 w-full bg-white text-center text-2xl py-5 shadow-lg gap-5
+               lg:flex lg:flex-row lg:static lg:w-auto lg:bg-transparent lg:shadow-none ">
+
+                <li
+                    class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200">
+                    <a href="./index.html">HOME</a>
+                </li>
+                <li
+                    class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200">
+                    <a href="./about.html">ABOUT</a>
+                </li>
+                <li
+                    class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200">
+                    <a href="./services.html">SERVICES</a>
+                </li>
+                <li
+                    class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200">
+                    <a href="./gallery.html">GALLERY</a>
+                </li>
+                <li
+                    class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200">
+                    <a href="./events.html">EVENTS</a>
+                </li>
+                <li
+                    class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200">
+                    <a href="./contactus.html">CONTACT US</a>
+                </li>
+            </ul>
+
+        </nav>
+
+
+        <!-- Background image -->
+        <div>
+            <div
+                class="bg-[url('https://eventsmanagementkerala.com/wp-content/uploads/2022/09/pexels-krishna-studio-5200435_15_185637-162346933677604.webp')] bg-cover bg-center h-[60vh] sm:h-[70vh] md:h-[80vh] lg:h-screen">
+
+
+            </div>
+        </div>
+    </header>
+
+    <div class="mx-10 my-10">
+        <img class="float-left p-2 " src="./media/logo.png">
+        <p class="text-justify">
+            We are an ISO 9001:2015-certified event management company based in Kerala, with over 18 years of
+            experience serving the Kerala event management industry.
+            </br> </br>
+            Luminar Event Management specialises in wedding event management, as well as a wide range of corporate,
+            personal, regional, public, and private event management services—creating lasting memories for
+            thousands of clients in the Malayalee community in Kerala and for those seeking destination weddings in
+            Kerala from other states of India and abroad.
+            </br> </br>
+            We started as a small firm in 2008 in Thrissur with small weddings, birthday parties, and Holy Communion
+            events. We initially organised small events in the Thrissur area. Since 2009–2010, we have successfully
+            organized more than 1,500 weddings, 350 corporate events, 75 inaugurations, and over 400 other private
+            events. Overall, we have managed more than 2,500 small- and large-scale events and 3,500 satisfied
+            clients across Kerala.
+            </br> </br>
+            Additionally, the brand name Luminar Event Management is often referred to interchangeably as Luminar
+            Events by the company and people in Kerala. Luminar Events, or simply Luminar, is primarily used as an
+            informal or short name for the company; however, our official name remains Luminar Event Management. We
+            mainly serve in God’s Own Country as a specialised event management company for Kerala’s event
+            management services.
+            </br> </br>
+            In 2008, our small venture was initiated in Thrissur city with small-scale event services for local
+            Malayalees in Thrissur. Initially, we handled event management tasks primarily in regions close to
+            Thrissur and its surroundings. Our hard work has enabled us to expand from the neighborhoods of Thrissur
+            to the popular territories of Cochin. Compared to other cities, we are now providing more services in
+            Ernakulam (Kochi) through our own production house, a trend that has continued over the last seven
+            years. What started as a small firm in 2008 has now expanded into a multi-locality venue selection
+            assistance and event management service across Kerala.
+            </br> </br>
+            We proudly serve all of Kerala, from bustling cities to serene villages, as one of the few Kerala-owned
+            event management companies fully dedicated to the state. Deeply rooted in Kerala’s rich culture and
+            traditions, we specialise in creating unforgettable events—whether for the Malayalam community on Kerala
+            soil or destination weddings for guests from across India and beyond. With extensive experience in event
+            management, we bring expertise and passion to every celebration.
+            </br> </br>
+            Today, Luminar Event Management has a strong presence across Kerala, with front offices in Kochi,
+            Thrissur, Calicut, and Trivandrum—the state’s most dynamic cities—supported by back offices, godowns,
+            and production facilities in all districts, delivering professional event management services in both
+            cities and villages across Kerala.
+        </p>
+    </div>
+
+    <div id="main" class="flex flex-col md:flex-row justify-evenly my-10">
+        <div class="mx-10 text-justify">
+            <h1 class="my-10 text-2xl sm:text-3xl md:text-4xl lg:text-4xl  font-black">Johnia P J - A Visionary's
+                Journey</h1>
+            <div>Mr Johnia P. J., also known as Mayjohn Pindiyan, is the CEO and
+                founder of Luminar Event Management Company. Mr Mayjohn, after his MBA graduation, worked under
+                several IT firms in Thrissur and Kochi. His talent lay elsewhere, though; he was a part of a
+                ganamela and orchestra troupe as a professional singer. His vocal ability was showcased on many
+                occasions and in wedding ceremonies. He tried to explore his passion with his own orchestra troupe,
+                the Valence Orchestra, but it didn’t develop as expected.
+                </br> </br>
+                Starting in 2008, the idea of “Event Management” came to his mind. Terms such as “wedding planners,”
+                as well as the “event management” field, were not there, and nobody had even heard the word in
+                Kerala, but events were handled by relatives themselves, not professionally. At that time, the only
+                popular thing was the catering industry, not the event management or wedding planning industry, and
+                it was not familiar to the people of Kerala until 2007 or 2008. This was the inspiration that led to
+                the founding of Luminar Event Management. Mayjohn’s interest in the performing arts brings the
+                collective insight of an audience and spectators to Luminar Event Management, allowing them to
+                organise occasions in a unique manner. For the first year, Luminar Event Management operated without
+                even an office.
+                </br> </br>
+                However, at the end of 2008, the company opened a small office in Kuraichira, Thrissur, marking its
+                transition into a fully functional organisation. As of now, the company has expanded significantly,
+                with multiple offices across various districts and cities in Kerala.</div>
+        </div>
+
+        <img class="float-left p-2 w-full max-w-sm h-auto  "
+            src="https://i.pinimg.com/736x/3c/63/1b/3c631b97815217aaa9716d368feb990a.jpg">
+    </div>
+
+    <div class="mx-10 mb-10 text-justify">
+        <h1 class=" mb-10 text-2xl sm:text-3xl md:text-4xl lg:text-4xl font-black">Our Vision​</h1>
+        <div>At Luminar Event Management, our vision is to become Kerala’s leading event management company, committed
+            to creating unforgettable experiences for the Malayali community and for those choosing Kerala as their
+            destination for weddings and special occasions. We aim to redefine the event planning industry through
+            innovative, seamless, and highly personalised services, ensuring every event—whether in cities, towns, or
+            villages—celebrates the rich traditions and cultural values of Kerala.
+            </br> </br>
+            In addition, Luminar envisions becoming the most trusted venue selection assistance service provider in
+            Kerala. With over 18 years of experience, we strive to be the go-to destination for clients seeking
+            reliable, detailed, and curated information about event venues. By offering a one-stop solution for venue
+            selection and complete event services, we eliminate the hassle of searching across multiple platforms—making
+            event planning easier, faster, and more efficient.</div>
+    </div>
+    <div class="mx-10 mb-10 text-justify">
+        <h1 class=" mb-10 text-2xl sm:text-3xl md:text-4xl lg:text-4xl font-black">Our Mission</h1>
+        <div>At Luminar Event Management, our mission is to deliver exceptional, professional event planning and
+            management services across the entire state of Kerala—from the northernmost district of Kasaragod to the
+            southern tip of Trivandrum. We are dedicated to serving the Malayali community as well as guests from
+            outside Kerala who choose this culturally rich land for their celebrations.
+            </br> </br>
+            We strive to make high-quality event services accessible not only in major cities but also in rural areas,
+            small towns, and villages throughout Kerala. Our approach blends creativity, cultural sensitivity, and
+            meticulous attention to detail to bring every client’s vision to life—whether it’s a traditional or
+            destination wedding, a corporate function, or a private celebration.
+            </br> </br>
+            With over 18 years of industry experience, Luminar also aims to become Kerala’s most trusted venue selection
+            assistance and guidance service provider. We provide clients with curated, comprehensive, and reliable data
+            on various Kerala event venues and experiences where we have previously conducted events, including
+            destination weddings, eliminating the need to search multiple sources. As a one-stop solution for both venue
+            selection assistance and complete event services, we are committed to making every event planning journey
+            seamless, tension-free, and memorable.</div>
+    </div>
+
+    <div class="mx-10 mb-10 text-justify">
+        <h1 class=" mb-10 text-2xl sm:text-3xl md:text-4xl lg:text-4xl font-black">A Recall of Achievements</h1>
+        <div>Our journey of accomplishments for Luminar event management in the film and entertainment industry has been
+            nothing short of remarkable. From adorning sets of acclaimed Malayalam films to celebrity weddings, our
+            event management has been gaining recognition. Our participation was in the movies Oppam with Superstar
+            Mohanlal, Bro Daddy, Honeybee, and the Malayalam big-budget film Mohanlal: Barozza.
+            </br> </br>
+            Now our focus is shifting towards destination weddings in Kerala, with hopes of bringing foreign couples
+            from around the globe to the land of gods. Kerala is becoming quite an apt location for picture-worthy
+            weddings for couples from other states of India. The coastal beaches, serene backwaters, and major
+            historical locations serve as the perfect backdrop for lovely destination weddings in Kerala.
+            </br> </br>
+            We are proud members of prestigious event management associations: EMAT (Event Management Association in
+            Thrissur), EMAK (Event Management Association in Kerala), and EEMA India: Event and Entertainment Management
+            Association. We have garnered various awards for our dedication to the event management industry in Kerala.
+            Our accomplishments have been celebrated in esteemed publications, including a feature on Dr. Sheha Pfizer’s
+            wedding by Luminar Event Management in The New York Times, solidifying our stature not just locally, but on
+            an international level.</div>
+    </div>
+
+    <div class="background-yellow-50 h-1/3 m-10">
+        <button class="bg-yellow-200 p-2 w-full">
+            <div class="text-xl">Do you have any questions?</div>
+            <div class="text-lg text-purple-700">Request pricing</div>
+        </button>
+    </div>
+
+    <div
+        class="flex flex-col items-center justify-center mx-auto mb-auto bg-[url('https://i.pinimg.com/736x/d3/0e/46/d30e4669bc6ecff3844e580314daa4be.jpg')] bg-cover bg-center h-screen">
+
+        <h1 class=" mb-10  text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-white text-center ">Our Blog: Stories by
+            Luminar</h1>
+        <div class="text-white text-sm sm:text-base md:text-lg lg:text-xl px-10">Luminar Event Management offers a
+            diverse range of blogs that cover topics
+            related to event management and
+            planning. From destination wedding planning to corporate events, each blog provides valuable insights to
+            help you plan your next event seamlessly.</div>
+
+    </div>
+
+
+    <div id="main" class="m-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-20 justify-evenly">
+        <!-- grid1 -->
+        <div class=" bg-gray-100 p-4 rounded-2xl cursor-pointer">
+            <img class="w-full rounded-2xl"
+                src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/JYO03778-r8jo0bhvon3rsf27yrsda1scrk5hyw3c3hoxrsgcns.webp"
+                alt="Card image">
+
+            <div class="p-4">
+                <h2 class="text-xl font-bold mb-2">Top 10 Destination Wedding Planners in Kerala</h2>
+                <p class="text-gray-600">
+                    Planning a wedding in God’s Own Country – Kerala is every couple’s dream. From
+                </p>
+            </div>
+        </div>
+        <!-- grid1 -->
+        <div class="bg-gray-100 p-4 rounded-2xl cursor-pointer">
+            <img class="w-full rounded-2xl"
+                src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/Plan-your-dream-wedding-at-@tripislifeDestinationWedding-Wedding-LuxuryWedding-Royal-wow-vibe-mood-kerala-India-Varkala-varkaladiaries-1-r7mcws28kzzw5gbl2v5fcq7gdhgmvey9g08jkne908.jpg"
+                alt="Card image">
+
+            <div class="p-4">
+                <h2 class="text-xl font-bold mb-2">Destination Backwater Wedding Cost in Alleppey, Kumarakom and Kochi?
+                    A Practical Breakdown</h2>
+                <p class="text-gray-600">
+                    Kerala, with its palm tree-filled, serene backwaters, is quickly becoming a favorite for couples
+                </p>
+            </div>
+        </div>
+
+        <!-- grid1 -->
+        <div class=" bg-gray-100 p-4 rounded-2xl cursor-pointer h-auto">
+            <img class="w-full rounded-2xl"
+                src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/Kerala-bride-Jowllery-in-india-r57p13a71aabwz4itah9wp83q96z0cgd4yomokzifs.webp"
+                alt="Card image">
+
+            <div class="p-4">
+                <h2 class="text-xl font-bold mb-2">How to Choose the Perfect Bridal Jewelry for Your Wedding</h2>
+                <p class="text-gray-600">
+                    Every bride wishes to feel and look their best on their wedding day, which </p>
+            </div>
+        </div>
+
+        <!-- grid1 -->
+        <div class=" bg-gray-100 p-4 rounded-2xl cursor-pointer">
+            <img class="w-full rounded-2xl"
+                src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/guruvayur-photo-1-1-r2rdzbiryenjodzrqh61joxczptyxwocazltduveag.webp"
+                alt="Card image">
+
+            <div class="p-4">
+                <h2 class="text-xl font-bold mb-2">Top 10 Photographers in Alappuzha: Capturing the moments</h2>
+                <p class="text-gray-600">
+                    The city of Alappuzha, popularly known as the ‘Venice of the East,’ is revered </p>
+            </div>
+        </div>
+
+        <!-- grid1 -->
+        <div class="bg-gray-100 p-4 rounded-2xl cursor-pointer">
+            <img class="w-full rounded-2xl"
+                src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/nalukettil-new-qwztovyb5wlq6h1a071d70oxsikyjunywkeii9gkd4.webp"
+                alt="Card image">
+
+            <div class="p-4">
+                <h2 class="text-xl font-bold mb-2">Top 5 Catering Services in Guruvayur</h2>
+                <p class="text-gray-600">
+                    Guruvayur is a religious and traditional place, with temple festivals, wedding ceremonies, and
+                    family </p>
+            </div>
+        </div>
+        <!-- grid1 -->
+        <div class="bg-gray-100 p-4 rounded-2xl cursor-pointer">
+            <img class="w-full rounded-2xl"
+                src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/House-boat-destination-wedding-in-Kerala-r1w0dfnq184fk9gkxx9xp34kfcsxuexixjn864l2jc.webp"
+                alt="Card image">
+
+            <div class="p-4">
+                <h2 class="text-xl font-bold mb-2">Houseboat Weddings In Kerala: A Dreamy Celebration on the Water</h2>
+                <p class="text-gray-600">
+                    Nowadays, couples are looking for special and memorable ways to tie the knot because </p>
+            </div>
+        </div>
+
+
+    </div>
+    <h1 class=" mb-10 text-4xl font-black">Testimonals</h1>
+    <div id="main" class="m-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10 justify-evenly">
+
+        <iframe class="w-full h-64" src="https://www.youtube.com/embed/3OT7cu_rH1Q"
+            title="Best event management team kerala | LUMINAR EVENTS Pullurampara" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+        <iframe class="w-full h-64" src="https://www.youtube.com/embed/dR39p4MJJb0"
+            title="Event Management Kerala | Wedding Planner Cochin, Thrissur" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe class="w-full h-64" src="https://www.youtube.com/embed/SGiV88VMwQ8"
+            title="Best Destination Beach Wedding Reception &amp; Venue in Thrissur and Kochi, Kerala, India | Luminar"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe class="w-full h-64" src="https://www.youtube.com/embed/Gx4RVmjho4s"
+            title="Hindu Wedding Entry Performance in Palakkad, Thrissur | Marriage Welcome Dances in Kerala"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe class="w-full h-64" src="https://www.youtube.com/embed/hTor-Ed8e50"
+            title="Malayali Vietnamese Destination Wedding in Thrissur, Venue - KR Thekkedathu Mana | #1 Kerala Wedding"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe class="w-full h-64" src="https://www.youtube.com/embed/dR39p4MJJb0"
+            title="Event Management Kerala | Wedding Planner Cochin, Thrissur" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <footer class="bg-[url('https://i.pinimg.com/1200x/fa/67/7f/fa677fb036bc9c22b696224c3fb0ea40.jpg')] bg bg-top bg-cover bg-center
+        bg-opacity-75  text-white">
+        <div class="bg-black/50 ">
+
+
+            <div class="text-center ">
+                <p class="p-10 text-2xl font-bold">Event Management: ISO 9001:2015 Certified Kerala Event Planners</p>
+                <p class="text-justify px-20">Luminar Event Management is Kerala’s premier ISO 9001:2015 certified
+                    company,
+                    specialising in destination
+                    weddings and corporate events for 18+ years. From our regional hubs in Kochi, Thrissur, Calicut, and
+                    Trivandrum, we provide end-to-end planning and venue selection exclusively within Kerala. Partner
+                    with
+                    Kerala’s trusted experts for stress-free, professionally managed celebrations.</p>
+            </div>
+
+            <div id="main" class="flex flex-col md:flex-row  justify-evenly px-10 py-10">
+                <div class="text-left">
+                    <div class="my-3 text-xl font-bold">QUICK LINKS</div>
+                    <ul class="list-none cursor-pointer">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About</a></li>
+                        <li><a href="./services.html">Services</a></li>
+                        <li><a href="./gallery.html">Gallery</a></li>
+                        <li><a href="./events.html">Events</a></li>
+                        <li><a href="./contactus.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="text-left">
+                    <div class="my-3 text-xl font-bold">SERVICES</div>
+                    <ul class="list-none cursor-pointer">
+                        <li>Wedding Planner</li>
+                        <li>Music & Entertainment</li>
+                        <li>Private Parties</li>
+                        <li>Destination Wedding</li>
+                        <li>Wedding Photography</li>
+
+                    </ul>
+                </div>
+
+                <div class="text-left">
+                    <div class="my-3 text-xl font-bold">OTHER LINKS</div>
+                    <ul class="list-none cursor-pointer">
+                        <li>Blog</li>
+                        <li>Testimonals</li>
+                        <li>Careers</li>
+                        <li>Privacy Policy</li>
+                        <li>Cancellation & Refund Policy</li>
+                        <li>Terms of service</li>
+                    </ul>
+                </div>
+
+                <div class="text-left">
+                    <div class="my-3 text-xl font-bold">CONTACT INFO</div>
+                    <ul class="list-none cursor-pointer">
+                        <li class="w-90">Luminar Event Management,</br> T V Center,</br> Kakkanad,</br> Kochi,
+                            </br>Kerala 682037</li>
+                        <!-- <li>Luminar Event Management, Flamon Complex, Main Rd, Kuriachira, Thrissur, Kerala 680006</li>
+                        <li>Luminar Event Management, Door No:VP 22/152ABC, Vazhakkad Panchayath, Oorkadavu, Po,
+                            Oorkadav, Akkod, Kozhikode, Kerala 673640</li> -->
+
+                    </ul>
+                </div>
+
+
+            </div>
+            <hr class="border-t-2 border-white mx-10 py-5" />
+            <p class="text-xl text-center font-bold">Contact : +91-859 -001-0011</p>
+            <p class="text-xl text-center pt-5 mb-7 font-bold">Email : luminarevents@gmail.com</p>
+            <div class="flex text-2xl gap-8 mt-5 mb-7 justify-center">
+                <a href="" class="hover:scale-150">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="" class="hover:scale-150">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="" class="hover:scale-150">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+            <hr class="border-t-2 border-white mx-10 py-5" />
+            <p class=" text-center py-10  ">© 2008–2026 Luminar Event Management. All Rights Reserved.</p>
+
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Icons from font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Luminar Events</title>
+</head>
+
+<body>
+    <header>
+
+        <nav class="flex justify-between items-center py-3 px-6 relative">
+
+            <!-- Logo -->
+            <img width="180px" src="./media/logo.png" alt="logo">
+
+            <!-- Hidden Checkbox -->
+            <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+            <!-- Hamburger Icon -->
+            <label for="menu-toggle" class="lg:hidden text-3xl cursor-pointer">
+                <span class="peer-checked:hidden">☰</span>
+                <span class="hidden peer-checked:inline">✖</span>
+            </label>
+
+            <!-- Menu -->
+            <ul class="hidden peer-checked:flex flex-col absolute top-26 left-0 w-full bg-white text-center text-2xl py-5 shadow-lg gap-5
+               lg:flex lg:flex-row lg:static lg:w-auto lg:bg-transparent lg:shadow-none ">
+
+                <li class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200"><a href="./index.html">HOME</a></li>
+                <li class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200"><a href="./about.html">ABOUT</a></li>
+                <li class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200"><a href="./services.html">SERVICES</a></li>
+                <li class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200"><a href="./gallery.html">GALLERY</a></li>
+                <li class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200"><a href="./events.html">EVENTS</a></li>
+                <li class="hover:text-amber-200 hover:underline underline-offset-10 hover:font-bold transition-all duration-200"><a href="./contactus.html">CONTACT US</a></li>
+            </ul>
+
+        </nav>
+
+
+        <!-- Background image -->
+        <div>
+            <div
+                class="bg-[url('./media/backgroundImage.avif')] bg-cover bg-center h-[60vh] sm:h-[70vh] md:h-[80vh] lg:h-screen">
+            </div>
+        </div>
+    </header>
+    <div>
+        <div>
+            <h1 class="mt-7 text-5xl font-bold text-center">Our services</h1>
+            <p class="mt-4 mb-10 text-2xl text-center">What we are offering</p>
+        </div>
+
+        <!-- Cards -->
+        <div
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 max-w-7xl mx-auto px-6 mb-20 justify-items-center">
+
+            <div
+                class="group w-full max-w-sm rounded-2xl overflow-hidden shadow-lg bg-white h-full flex flex-col transition duration-300 hover:shadow-2xl hover:-translate-y-2">
+
+                <img class="w-full h-48 object-cover transition duration-300 group-hover:scale-110"
+                    src="./media/card1.avif" alt="Card image">
+
+                <div class="p-4 grow">
+                    <h2 class="text-xl font-bold mb-2">Venue Selection</h2>
+                    <p class="text-gray-600">
+                        Find the perfect venue that matches your wedding theme and guest capacity.
+                    </p>
+                    <hr class="border-t-1 border-gray-600 mt-10">
+                    <p class="text-gray-600 text-right my-5 cursor-pointer hover:font-bold">Read more &#8594</p>
+                </div>
+            </div>
+
+            <div
+                class="group w-full max-w-sm rounded-2xl overflow-hidden shadow-lg bg-white h-full flex flex-col transition duration-300 hover:shadow-2xl hover:-translate-y-2">
+
+                <img class="w-full h-48 object-cover transition duration-300 group-hover:scale-110"
+                    src="./media/card2.jpg" alt="Card image">
+
+                <div class="p-4 grow">
+                    <h2 class="text-xl font-bold mb-2">Catering</h2>
+                    <p class="text-gray-600">
+                        Indulge in a delightful culinary experience with customized menus to suit your preferences and
+                        guest needs.
+                    </p>
+                    <hr class="border-t-1 border-gray-600 mt-10">
+                    <p class="text-gray-600 text-right my-5 cursor-pointer hover:font-bold">Read more &#8594</p>
+                </div>
+            </div>
+
+            <div
+                class="group w-full max-w-sm rounded-2xl overflow-hidden shadow-lg bg-white h-full flex flex-col transition duration-300 hover:shadow-2xl hover:-translate-y-2">
+
+                <img class="w-full h-48 object-cover transition duration-300 group-hover:scale-110"
+                    src="./media/card3.jpg" alt="Card image">
+
+                <div class="p-4 grow">
+                    <h2 class="text-xl font-bold mb-2">Photography & Videography</h2>
+                    <p class="text-gray-600">
+                        Capture every precious moment with professional photography and cinematic videography.
+                    </p>
+                    <hr class="border-t-1 border-gray-600 mt-10">
+                    <p class="text-gray-600 text-right my-5 cursor-pointer hover:font-bold">Read more &#8594</p>
+                </div>
+            </div>
+
+            <div
+                class="group w-full max-w-sm rounded-2xl overflow-hidden shadow-lg bg-white h-full flex flex-col transition duration-300 hover:shadow-2xl hover:-translate-y-2">
+
+                <img class="w-full h-48 object-cover transition duration-300 group-hover:scale-110"
+                    src="./media/card4.jpg" alt="Card image">
+
+                <div class="p-4 grow">
+                    <h2 class="text-xl font-bold mb-2">Styling & grooming</h2>
+                    <p class="text-gray-600">
+                        Look your best with expert styling, makeup, and grooming services for the bride, groom, and
+                        family.
+                    </p>
+                    <hr class="border-t-1 border-gray-600 mt-10">
+                    <p class="text-gray-600 text-right my-5 cursor-pointer hover:font-bold">Read more &#8594</p>
+                </div>
+            </div>
+
+            <div
+                class="group w-full max-w-sm rounded-2xl overflow-hidden shadow-lg bg-white h-full flex flex-col transition duration-300 hover:shadow-2xl hover:-translate-y-2">
+
+                <img class="w-full h-48 object-cover transition duration-300 group-hover:scale-110"
+                    src="./media/card5.jpg" alt="Card image">
+
+                <div class="p-4 grow">
+                    <h2 class="text-xl font-bold mb-2">Decoration</h2>
+                    <p class="text-gray-600">
+                        Transform your venue with breathtaking decor, including floral arrangements, lighting, and
+                        themed setups.
+                    </p>
+                    <hr class="border-t-1 border-gray-600 mt-10">
+                    <p class="text-gray-600 text-right my-5 cursor-pointer hover:font-bold">Read more &#8594</p>
+                </div>
+            </div>
+
+            <div
+                class="group w-full max-w-sm rounded-2xl overflow-hidden shadow-lg bg-white h-full flex flex-col transition duration-300 hover:shadow-2xl hover:-translate-y-2">
+
+                <img class="w-full h-48 object-cover transition duration-300 group-hover:scale-110"
+                    src="./media/card6.jpg" alt="Card image">
+
+                <div class="p-4 grow">
+                    <h2 class="text-xl font-bold mb-2">DJ & Entertainment</h2>
+                    <p class="text-gray-600">
+                        Set the mood with top-notch DJs, live bands, and cultural performances to keep guests
+                        entertained.
+                    </p>
+                    <hr class="border-t-1 border-gray-600 mt-10">
+                    <p class="text-gray-600 text-right my-5 cursor-pointer hover:font-bold">Read more &#8594</p>
+                </div>
+            </div>
+
+            <div
+                class="group w-full max-w-sm rounded-2xl overflow-hidden shadow-lg bg-white h-full flex flex-col transition duration-300 hover:shadow-2xl hover:-translate-y-2">
+
+                <img class="w-full h-48 object-cover transition duration-300 group-hover:scale-110"
+                    src="./media/card7.jpg" alt="Card image">
+
+                <div class="p-4 grow">
+                    <h2 class="text-xl font-bold mb-2">Guest Transfers</h2>
+                    <p class="text-gray-600">
+                        Ensure seamless transportation for your guests with well-coordinated travel arrangements.
+                    </p>
+                    <hr class="border-t-1 border-gray-600 mt-10">
+                    <p class="text-gray-600 text-right my-5 cursor-pointer hover:font-bold">Read more &#8594</p>
+                </div>
+            </div>
+
+            <div
+                class="group w-full max-w-sm rounded-2xl overflow-hidden shadow-lg bg-white h-full flex flex-col transition duration-300 hover:shadow-2xl hover:-translate-y-2">
+
+                <img class="w-full h-48 object-cover transition duration-300 group-hover:scale-110"
+                    src="./media/card8.png" alt="Card image">
+
+                <div class="p-4 grow">
+                    <h2 class="text-xl font-bold mb-2">Trousseau Packing</h2>
+                    <p class="text-gray-600">
+                        Expertly pack and present bridal outfits and accessories with style and elegance.
+                    </p>
+                    <hr class="border-t-1 border-gray-600 mt-10">
+                    <p class="text-gray-600 text-right my-5 cursor-pointer hover:font-bold">Read more &#8594</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="bg-[url('https://i.pinimg.com/1200x/fa/67/7f/fa677fb036bc9c22b696224c3fb0ea40.jpg')] bg bg-top bg-cover bg-center
+        bg-opacity-75  text-white">
+        <div class="bg-black/50 ">
+
+
+            <div class="text-center ">
+                <p class="p-10 text-2xl font-bold">Event Management: ISO 9001:2015 Certified Kerala Event Planners</p>
+                <p class="text-justify px-20">Luminar Event Management is Kerala’s premier ISO 9001:2015 certified
+                    company,
+                    specialising in destination
+                    weddings and corporate events for 18+ years. From our regional hubs in Kochi, Thrissur, Calicut, and
+                    Trivandrum, we provide end-to-end planning and venue selection exclusively within Kerala. Partner
+                    with
+                    Kerala’s trusted experts for stress-free, professionally managed celebrations.</p>
+            </div>
+
+            <div id="main" class="flex flex-col md:flex-row  justify-evenly px-10 py-10">
+                <div class="text-left">
+                    <div class="my-3 text-xl font-bold">QUICK LINKS</div>
+                    <ul class="list-none cursor-pointer">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About</a></li>
+                        <li><a href="./services.html">Services</a></li>
+                        <li><a href="./gallery.html">Gallery</a></li>
+                        <li><a href="./events.html">Events</a></li>
+                        <li><a href="./contactus.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="text-left">
+                    <div class="my-3 text-xl font-bold">SERVICES</div>
+                    <ul class="list-none cursor-pointer">
+                        <li>Wedding Planner</li>
+                        <li>Music & Entertainment</li>
+                        <li>Private Parties</li>
+                        <li>Destination Wedding</li>
+                        <li>Wedding Photography</li>
+
+                    </ul>
+                </div>
+
+                <div class="text-left">
+                    <div class="my-3 text-xl font-bold">OTHER LINKS</div>
+                    <ul class="list-none cursor-pointer">
+                        <li>Blog</li>
+                        <li>Testimonals</li>
+                        <li>Careers</li>
+                        <li>Privacy Policy</li>
+                        <li>Cancellation & Refund Policy</li>
+                        <li>Terms of service</li>
+                    </ul>
+                </div>
+
+                <div class="text-left">
+                    <div class="my-3 text-xl font-bold">CONTACT INFO</div>
+                    <ul class="list-none cursor-pointer">
+                        <li class="w-90">Luminar Event Management,</br> T V Center,</br> Kakkanad,</br> Kochi,
+                            </br>Kerala 682037</li>
+                        <!-- <li>Melodia Event Management, Flamon Complex, Main Rd, Kuriachira, Thrissur, Kerala 680006</li>
+                        <li>Melodia Event Management, Door No:VP 22/152ABC, Vazhakkad Panchayath, Oorkadavu, Po,
+                            Oorkadav, Akkod, Kozhikode, Kerala 673640</li> -->
+
+                    </ul>
+                </div>
+
+
+            </div>
+            <hr class="border-t-2 border-white mx-10 py-5" />
+            <p class="text-xl text-center font-bold">Contact : +91-859 -001-0011</p>
+            <p class="text-xl text-center pt-5 mb-7 font-bold">Email : luminarevents@gmail.com</p>
+            <div class="flex text-2xl gap-8 mt-5 mb-7 justify-center">
+                <a href="" class="hover:scale-150">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="" class="hover:scale-150">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="" class="hover:scale-150">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+            <hr class="border-t-2 border-white mx-10 py-5" />
+            <p class=" text-center py-10  ">© 2008–2026 Luminar Event Management. All Rights Reserved.</p>
+
+        </div>
+    </footer>
+</body>
+
+</html>
